@@ -1,0 +1,6 @@
+skills
+Linux
+Devops
+sql
+java
+python

@@ -1,0 +1,4 @@
+Student name
+Student age
+Student Gender
+student department
